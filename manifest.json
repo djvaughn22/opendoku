@@ -1,7 +1,8 @@
 {
-  "name": "OpenDoku — the puzzle-games family",
+  "id": "/",
+  "name": "OpenDoku",
   "short_name": "OpenDoku",
-  "description": "Photo puzzles starring your people: Face Regions and Face Slide. Plus the OpenDoku Originals: Picture Sudoku, Mega Slide, SlopeDoku, SurfDoku, and MineDoku.",
+  "description": "Puzzles made from your own photos, plus original logic games.",
   "start_url": "/",
   "display": "standalone",
   "orientation": "portrait",
